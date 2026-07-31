@@ -10,7 +10,7 @@ SCUSE = [
     "Ho accidentalmente evocato un demone e ora mi sta costringendo a giocare a Monopoli.",
     "C'era un'invasione di zombie nel mio quartiere, ma per fortuna pioveva e si sono sciolti.",
     "Ho dovuto aiutare Batman. Non posso dirti di più, è top secret.",
-    "Il mio caffè era così forte che ho viaggiato nel tempo e sono appena tornato."
+    "Il mio caffè era così forte che ho viaggiato nel tempo e sono appena tornato!!!!"
 ]
 
 def genera_scusa():
